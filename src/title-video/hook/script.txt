@@ -1,0 +1,4 @@
+There’s a lot of misunderstanding around the Kannada language — especially from people who aren’t native speakers.
+Most say ‘Kannada is hard to learn,’ but in reality, it’s not the language — it’s the way it’s taught.
+I realized this after trying a few apps myself. Some jump straight into grammar like you already know the basics, others throw random words without any structure.
+So instead of complaining, I decided to fix the root problem — by building an app that makes learning Kannada natural, structured, and actually meaningful
