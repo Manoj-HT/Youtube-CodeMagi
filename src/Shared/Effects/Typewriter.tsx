@@ -17,6 +17,7 @@ const Typewriter = (typeWriterProps: TypeWriterProps) => {
 			justifyContent: 'center',
 			alignItems: 'center',
 			fontFamily: 'Montserrat',
+			...typeWriterProps.styles
 		},
 	};
 	// JS =============================================>
@@ -40,7 +41,8 @@ const Typewriter = (typeWriterProps: TypeWriterProps) => {
 
 export default Typewriter;
 
-type TypeWriterProps = {
+export type TypeWriterProps = {
 	text: string;
 	fromToFrame: [number, number];
+	styles?: CSSProperties
 };

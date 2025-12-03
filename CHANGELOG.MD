@@ -1,3 +1,8 @@
+# 10
+
+1. project workflow set up 
+2. completed scenes till Powerful Architecture
+
 # 9
 
 1. added end at attribute for audio file in intro

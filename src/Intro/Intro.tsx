@@ -5,7 +5,7 @@ import {
 	interpolate,
 	staticFile,
 	useCurrentFrame,
-	Audio,
+	Html5Audio as Audio,
 } from 'remotion';
 import BackDrop from './Components/BackDrop';
 import BackgroundCircle from './Components/BackgroundCircle';
@@ -77,7 +77,7 @@ const Intro = () => {
 				<BackgroundCircle />
 			</div>
 			<div style={{ ...styles.title, opacity: `${opacity}` }}>
-				<Typewriter text="This is my title text" fromToFrame={[250, 370]} />
+				<Typewriter text="Designing Kannada content management system" fromToFrame={[250, 370]} />
 			</div>
 			<Audio src={staticFile("intro-music/music.mp3")} endAt={600} />
 		</div>
